@@ -15,6 +15,12 @@ Tested with **MATLAB R2025a** and **Signal Processing Toolbox**. Set the Current
 1. Run [`ISACSigTx0608for5200.m`](ISACSigTx0608for5200.m) to generate the transmit waveform and save the receiver reference.
 2. Run [`OFDM_DAS_UsedFinal.m`](OFDM_DAS_UsedFinal.m) for **1 V**. For **5 V**, replace `500hz1v` with `500hz5v` in `cfg.rxCsv` and rerun the script.
 
+## Licenses
+
+- **MATLAB code** — Both `.m` scripts are available under the [MIT License](LICENSE).
+- **Raw measurements** — The two CSV files in [Release v1.0.0](https://github.com/huanhuan1799/Cyclic-Prefix-OFDM-Probing-for-Spatial-ISI-Free-DAS-via-Frequency-Domain-Channel-Reconstruction/releases/tag/v1.0.0) are available under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). See the [data attribution instructions](DATA_LICENSE.md).
+- **Image** — `Soochow.png` is excluded from both licenses.
+
 ## References and BibTeX
 
 Papers [2] and [3] have been submitted for publication. All three citations refer to the arXiv preprints.
