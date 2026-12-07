@@ -8,6 +8,8 @@ This repository provides MATLAB code and raw measurements for [1], accepted for 
 
 ## Reproduce the sensing results (Section V of [1])
 
+Download both raw CSV files from **Assets** in [Release v1.0.0](https://github.com/huanhuan1799/Cyclic-Prefix-OFDM-Probing-for-Spatial-ISI-Free-DAS-via-Frequency-Domain-Channel-Reconstruction/releases/tag/v1.0.0). The filenames contain `500hz1v` for 1 V and `500hz5v` for 5 V.
+
 Tested with **MATLAB R2025a** and **Signal Processing Toolbox**. Set the Current Folder to a writable directory containing both scripts, `Soochow.png`, and the two CSV files.
 
 1. Run [`ISACSigTx0608for5200.m`](ISACSigTx0608for5200.m) to generate the transmit waveform and save the receiver reference.
